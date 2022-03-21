@@ -1,4 +1,4 @@
-# **Why YAML?**
+**# Why YAML?**
 
 It is now required, but a nice to have, to know Python and how to code in Python.
 
