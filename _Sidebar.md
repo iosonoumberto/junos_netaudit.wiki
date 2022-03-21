@@ -15,6 +15,7 @@
 * [[ Audit configuration files ]]
 * [[ Audit commands file ]]
 * [[ Specify devices to be audited ]]
+* [[ Checks output file ]]
 
 ## Checking data
 * [[ Understanding and running the post processing script ]]
