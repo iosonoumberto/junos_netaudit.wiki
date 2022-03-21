@@ -69,6 +69,16 @@ By using Tables & Views we can easily extract data from any Junos command and sp
 
 The actual parsing and data extraction is performed, under the hoods, by PyEz. We are not required to write the parsing logic, just to define what we want to extract.
 
+## Where to store table&views files
+
+All the files must be saved into a folder called tableviews.
+
+That folder contains all the yaml files specifying how to extract data for a given command.
+
+In order to integrate/add a new command, we simply need to create the YAML file defining the table&view and save it in the appropriate folder.
+
+Please refer to [[ Audit Commands file ]] to understand how to enable a command (a table&view) and which conditions must be met.
+
 ## Non standard commands
 
 It might happen that some Juniper commands do not have a RPC or provide an invalid XML output.
