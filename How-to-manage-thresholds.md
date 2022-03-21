@@ -39,3 +39,17 @@ mem:
 ```
 
 When the script is executed, for a given device, it learns its model and role. Based on them, when performing a threshold test, it will use the global threshold unless a more specific one is defined.
+
+## Thresholds and Views fields
+
+When defining a threshold test, we only specify a tfield, test field.
+
+This test field is used to
+* find data inside the device json (as defined by the table&view)
+* find threshold in configuration file
+
+As a consequence, there must be a match between threshold name and view field.
+
+If the temperature information was defined within the view as 'temp' then the threshold must be name 'temp' within thresholds files.
+
+This is to make code easier but can also save some headaches to end users as they will not deal with different variable names for the same piece of data
