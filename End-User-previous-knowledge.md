@@ -12,7 +12,7 @@ By doing so, we remove the need to develop/design a parsing logic to understand 
 
 As a result, all the configuration and input files are required to be written in YAML.
 
-**# YAML and data structures**
+# YAML and data structures
 
 It is fundamental to understand how to write lists and dictionaries in YAML.
 
