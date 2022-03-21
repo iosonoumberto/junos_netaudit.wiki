@@ -25,4 +25,6 @@ Currently (march 2022), this tool allows:
 * [[ Understanding and running the post processing script ]]
 * [[ Checks file ]]
 * [[ Test types ]]
-
+* [[ How to manage thresholds ]]
+* [[ Adding new checks ]]
+* [[ Checks report file ]]
