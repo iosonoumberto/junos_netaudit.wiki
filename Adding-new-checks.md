@@ -63,6 +63,8 @@ Now, imagine you want to verify that FPCs do not cross a certain temperature.
 
 This sounds like a thresholds test.
 
+[[ Test types ]] along with their descriptions and examples are available.
+
 Again, first, we find the data we are interested in:
 
 ```
