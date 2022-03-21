@@ -8,5 +8,5 @@ Currently (march 2022), this tool allows:
 * basic data checks and tests
 
 Table of contents:
-* Pre-requisites and installation
+* [[ Before you start ]]
 
