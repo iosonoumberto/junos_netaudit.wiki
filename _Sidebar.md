@@ -27,4 +27,4 @@
 ## Verifying configuration
 * [[ Understanding and running the configuration verification script ]]
 * [[ Extracting configuration via XPATH ]]
-* [[ [Telling the script how to verify device configuration ]]
+* [[ Telling the script how to verify device configuration ]]
