@@ -23,3 +23,8 @@
 * [[ How to manage thresholds ]]
 * [[ Adding new checks ]]
 * [[ Checks report file ]]
+
+## Verifying configuration
+* [[ Understanding and running the configuration verification script ]]
+* [[ Extracting configuration via XPATH ]]
+* [[ [Telling the script how to verify device configuration ]]
