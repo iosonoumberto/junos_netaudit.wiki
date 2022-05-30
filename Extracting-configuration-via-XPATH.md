@@ -36,13 +36,26 @@ Let's suppose to have this XML object
 
 With XPATH we specify the path to follow along the tree in order to reach, and extract, interesting elements.
 
-For example, with "/protocols/ospf/area/interface/name" we are going to extract all the configured ospf interfaces. As a result, we will obtain a list of 3 elements (3 xml nodes).
+For example, with
+```
+"/protocols/ospf/area/interface/name"
+```
+we are going to extract all the configured ospf interfaces. As a result, we will obtain a list of 3 elements (3 xml nodes).
 
-To get the actual text of the nodes (interface name, e.g. ge-0/0/0.0) we have to use "/protocols/ospf/area/interface/name/text()"
+To get the actual text of the nodes (interface name, e.g. ge-0/0/0.0) we have to use
+```
+"/protocols/ospf/area/interface/name/text()"
+```
 
 We can tell xpath to take or avoid certain branches.
 For example, we want to extract interface-type but we do not want to consider lo0 interface.
-As a result, our xpath becomes "/protocols/ospf/area/interface[name!='lo0.0']/interface-type/text()"
+As a result, our xpath becomes
+```
+"/protocols/ospf/area/interface[name!='lo0.0']/interface-type/text()"
+```
 
 Similarly, assuming router has multiple ospf areas configured, we might extract data for for are 0
-Xpath would be "/protocols/ospf/area[name='0.0.0.0']/interface/interface-type/text()"
+Xpath would be
+```
+"/protocols/ospf/area[name='0.0.0.0']/interface/interface-type/text()"
+```
