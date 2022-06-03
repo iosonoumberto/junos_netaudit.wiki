@@ -33,3 +33,7 @@ Currently (march 2022), this tool allows:
 * [[ Understanding and running the configuration verification script ]]
 * [[ Extracting configuration via XPATH ]]
 * [[ Telling the script how to verify device configuration ]]
+
+## Plotting
+* [[ Plotting data ]]
+* [[ Plot types ]]
