@@ -29,6 +29,6 @@
 * [[ Extracting configuration via XPATH ]]
 * [[ Telling the script how to verify device configuration ]]
 
-##Plotting
+## Plotting
 * [[ Plotting data ]]
-* [[Plot types ]]
+* [[ Plot types ]]
